@@ -1,0 +1,9 @@
+spring.application.name=fecha-onze
+
+spring.datasource.url=jdbc:postgresql://SEU_HOST.neon.tech/fechaonze?sslmode=require
+spring.datasource.username=SEU_USUARIO
+spring.datasource.password=SUA_SENHA
+
+spring.jpa.hibernate.ddl-auto=validate
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.PostgreSQLDialect
