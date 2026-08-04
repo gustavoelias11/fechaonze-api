@@ -1,5 +1,6 @@
 package com.fechaonze.api.domain.usuario.entity;
 
+import com.fechaonze.api.domain.usuario.dto.DadosAtualizacaoUsuario;
 import com.fechaonze.api.domain.usuario.dto.DadosCadastroUsuario;
 import jakarta.persistence.*;
 import lombok.Getter;
@@ -32,5 +33,17 @@ public class Usuario {
         this.senha = dados.senha();
         this.tipo = dados.tipo();
         this.ativo = true;
+    }
+
+    public void atualizarInformacoes(DadosAtualizacaoUsuario dadosAtualizacao) {
+        if (dadosAtualizacao.usuario() != null) {
+            this.usuario = dadosAtualizacao.usuario();
+        }
+        if (dadosAtualizacao.email() != null) {
+            this.email = dadosAtualizacao.email();
+        }
+        if (dadosAtualizacao.senha() != null) {
+            this.senha = dadosAtualizacao.senha();
+        }
     }
 }
