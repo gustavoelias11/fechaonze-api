@@ -31,3 +31,6 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Ignorando credenciais de banco de dados locais
+src/main/resources/application.properties
